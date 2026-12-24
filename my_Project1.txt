@@ -2,3 +2,6 @@
 here i write all the information about my project 
 This line add in GitHub 
 This line add form new branch : Add-feature
+
+ here I add documentation  and solve the specific issus no is : #2
+ 
